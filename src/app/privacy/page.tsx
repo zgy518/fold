@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -9,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-zinc-50">
       <div className="mx-auto max-w-2xl px-4 py-16 sm:py-24">
-        <a href="/" className="mb-8 inline-flex items-center gap-1 text-sm text-indigo-600 hover:text-indigo-700">
+        <Link href="/" className="mb-8 inline-flex items-center gap-1 text-sm text-indigo-600 hover:text-indigo-700">
           <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
           </svg>
@@ -59,7 +60,7 @@ export default function PrivacyPage() {
               For questions about this privacy policy, contact:{" "}
               <a href="mailto:18800492787@163.com" className="text-indigo-600 hover:text-indigo-700">
                 18800492787@163.com
-              </a>
+              </Link>
             </p>
           </section>
         </div>

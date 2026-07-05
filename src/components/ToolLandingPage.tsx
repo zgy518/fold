@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ToolLandingConfig } from "@/lib/tool-landing-data";
 
 interface ToolLandingPageProps {
@@ -12,15 +13,15 @@ export function ToolLandingPage({ config }: ToolLandingPageProps) {
       {/* Header */}
       <header className="border-b border-zinc-200 bg-white">
         <div className="mx-auto flex h-14 max-w-3xl items-center justify-between px-4 sm:px-6">
-          <a href="/" className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2">
             <svg className="h-6 w-6 text-indigo-500" viewBox="0 0 24 24" fill="none" strokeWidth={2} stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
             </svg>
             <span className="text-lg font-bold text-zinc-900">Fold</span>
-          </a>
-          <a href="/privacy" className="text-sm text-zinc-500 hover:text-zinc-700 transition-colors">
+          </Link>
+          <Link href="/privacy" className="text-sm text-zinc-500 hover:text-zinc-700 transition-colors">
             Privacy
-          </a>
+          </Link>
         </div>
       </header>
 
@@ -36,7 +37,7 @@ export function ToolLandingPage({ config }: ToolLandingPageProps) {
           <p className="mt-4 text-lg text-zinc-500 max-w-xl mx-auto">
             {config.hero.subheading}
           </p>
-          <a
+          <Link
             href={appUrl}
             className="mt-8 inline-flex items-center gap-2 rounded-xl bg-indigo-500 px-6 py-3 text-sm font-semibold text-white
               transition-all duration-200 hover:bg-indigo-600 active:scale-[0.98]"
@@ -45,7 +46,7 @@ export function ToolLandingPage({ config }: ToolLandingPageProps) {
             <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>
-          </a>
+          </Link>
         </div>
       </section>
 
@@ -112,13 +113,13 @@ export function ToolLandingPage({ config }: ToolLandingPageProps) {
           <p className="mt-2 text-zinc-600">
             Free to use. No signup. No uploads. 100% private.
           </p>
-          <a
+          <Link
             href={appUrl}
             className="mt-6 inline-flex items-center gap-2 rounded-xl bg-indigo-500 px-6 py-3 text-sm font-semibold text-white
               transition-all duration-200 hover:bg-indigo-600 active:scale-[0.98]"
           >
             Open Fold — free
-          </a>
+          </Link>
         </div>
       </section>
 

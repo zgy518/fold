@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { hasValidLicense } from "@/lib/storage";
 
 interface HeaderProps {
@@ -29,12 +30,12 @@ export function Header({ onUpgradeClick, remainingFree }: HeaderProps) {
               {remainingFree} free left today
             </span>
           )}
-          <a
+          <Link
             href="/privacy"
             className="text-zinc-500 transition-colors hover:text-zinc-700"
           >
             Privacy
-          </a>
+          </Link>
           {onUpgradeClick && !licensed && (
             <button
               onClick={onUpgradeClick}
