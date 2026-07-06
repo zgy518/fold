@@ -15,7 +15,7 @@ export default function PrivacyPage() {
             <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
           </svg>
           Back to Fold
-        </a>
+        </Link>
 
         <h1 className="text-3xl font-bold text-zinc-900">Privacy Policy</h1>
         <p className="mt-2 text-sm text-zinc-500">Last updated: July 4, 2026</p>
@@ -60,7 +60,7 @@ export default function PrivacyPage() {
               For questions about this privacy policy, contact:{" "}
               <a href="mailto:18800492787@163.com" className="text-indigo-600 hover:text-indigo-700">
                 18800492787@163.com
-              </Link>
+              </a>
             </p>
           </section>
         </div>
