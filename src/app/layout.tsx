@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { GoogleAnalytics } from "@/lib/analytics";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Fold — Free Online PDF Tools",
@@ -70,6 +71,7 @@ export default function RootLayout({
       <body className="min-h-full">
         {children}
         <GoogleAnalytics />
+        <Analytics />
       </body>
     </html>
   );
